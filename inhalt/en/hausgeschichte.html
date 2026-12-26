@@ -1,0 +1,48 @@
+titel: Hausgeschichte: house history research software | Ahnfolio
+beschreibung: Who lived in which house, when, and how do we know? Free software for house and local history research, every entry with its source. For Mac, Windows and Linux.
+
+<section class="band auftakt blau"><div class="paar"><div>
+<h1>Hausgeschichte: who lived in which house, and when?</h1>
+<p class="gross">Hausgeschichte brings together old sources such as fire insurance registers, tax lists and citizens’ rolls, house by house. Every entry stays linked to its place in the source.</p>
+<p class="knoepfe"><a class="knopf" href="#download">Download Hausgeschichte {{fassung hausgeschichte}}</a></p>
+<p class="klein">Free, for Mac, Windows and Linux. A preview version; the interface is currently in German.</p>
+</div>{{foto haus 1800 1125 eilig | House 102 with its owners from Martin Falkner to Johann Grasmück, the sources and the values of its buildings}}</div>
+<p class="klein">The pictures show the invented village of <a href="#example">Haselbronn</a>, which you can open yourself.</p></section>
+
+<section class="band"><h2>What Hausgeschichte does</h2><dl class="liste">
+<div><dt>Successive owners of each house</dt><dd>All house numbers at a glance, and for each house its owners one after another, across several sources. Joint owners and successors are shown as such.</dd></div>
+<div><dt>Always with evidence</dt><dd>Click a name to reach the line in the original text. Years appear only where the source gives them.</dd></div>
+<div><dt>Buildings and values</dt><dd>House, barn, stable: what the sources valued is set side by side for each house.</dd></div>
+<div><dt>Import tables</dt><dd>From ODS, Excel (.xlsx) or CSV. You assign the columns and see beforehand what is unclear. Or enter your finds by hand.</dd></div>
+<div><dt>Review instead of guessing</dt><dd>Unclear lines, similar spellings, the same person in several houses, father and son: the program shows you what it is not sure about.</dd></div>
+<div><dt>Renumbered houses</dt><dd>If a village was renumbered, Hausgeschichte suggests which old house matches which new one.</dd></div>
+</dl></section>
+
+<section class="band ton"><div class="programm um"><div><h2>The village plan as a map</h2>
+<p>Load a plan as SVG or a scan as PNG or JPG. The program recognises house numbers in an SVG plan, and you place missing houses with a click.</p>
+<p>Click a house to open its history. Yellow houses still have something to review.</p>
+</div>{{foto karte 1800 1125 | House number plan of the invented village of Haselbronn with rows of houses, a church and a river}}</div></section>
+
+<section class="band" id="example"><h2>Try it: the village of Haselbronn</h2>
+<p class="einleitung">Haselbronn does not exist. Its people, houses and values are made up, but structured like real transcriptions. The files are <a href="https://github.com/ahnfolio/hausgeschichte/tree/main/beispiel">in the “beispiel” folder on GitHub</a>.</p>
+<ol class="schritte">
+<li><h3>Create a project</h3><p>Choose “Neues Projekt …” (new project) and a place to save it.</p></li>
+<li><h3>Import the sources</h3><p>Under “Quellen” (sources) choose “Tabelle importieren” and select the five “Brandkataster” files together.</p></li>
+<li><h3>Load the plan</h3><p>Under “Karte” (map) import the house number plan of 1833.</p></li>
+<li><h3>Look around</h3><p>House 102 shows successive owners and values, house 108 joint owners.</p></li>
+</ol></section>
+
+<section class="band ton" id="download"><h2>Download</h2>{{dateien hausgeschichte}}
+<div id="install" class="system">
+<div><h3>Mac</h3><ol><li>Double-click the file and drag <strong>Hausgeschichte</strong> onto the <strong>Applications</strong> folder.</li><li>Double-click Hausgeschichte in Applications. When the warning appears, click <strong>Done</strong>, not “Move to Trash”.</li><li>Open <strong>System Settings › Privacy &amp; Security</strong>, scroll to the bottom and choose <strong>Open Anyway</strong> twice.</li></ol></div>
+<div><h3>Windows</h3><ol><li>Double-click the file.</li><li>If you see “Windows protected your PC”, click <strong>More info</strong>, then <strong>Run anyway</strong>.</li><li>Follow the steps. No administrator password is needed.</li></ol><p>If there is no “Run anyway” and Windows 11 mentions Smart App Control, please leave your settings alone and <a href="https://github.com/ahnfolio/hausgeschichte/issues">tell us</a>.</p></div>
+<div><h3>Linux</h3><ol><li>Right-click the file, choose <strong>Properties</strong> and allow it to run as a program.</li><li>Double-click the file.</li></ol><p>If nothing happens on Ubuntu, Debian or Mint, this helps: <code>sudo apt install fuse3 libxkbcommon-x11-0</code></p></div>
+</div>
+<p class="klein">The warning appears because Hausgeschichte is not registered with Apple and Microsoft. The program tells you about new versions and installs them when you click.</p></section>
+
+<section class="band"><h2>Good to know</h2><dl class="liste">
+<div><dt>Your data</dt><dd>A project is a single file on your computer. You need no account.</dd></div>
+<div><dt>Your own website</dt><dd>The JSON export supplies the data for a website of your own. <a href="https://github.com/ahnfolio/hausgeschichte/blob/main/docs/export-format.md">Description of the format (in German)</a></dd></div>
+<div><dt>AI, only if you want it</dt><dd>A connected AI program can look things up in the project and answer questions with evidence, but cannot change anything. What it reads goes to its provider. <a href="https://github.com/ahnfolio/hausgeschichte#ki-anbinden-optional">How to connect it (in German)</a></dd></div>
+<div><dt>Still missing</dt><dd>PDF maps, tracing plans inside the program, a time slider for the map, and direct import from <a href="seite:lesepult">Lesepult</a>.</dd></div>
+</dl></section>

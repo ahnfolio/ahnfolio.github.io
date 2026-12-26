@@ -1,0 +1,48 @@
+titel: Hausgeschichte: Häuser und ihre Bewohner erforschen | Ahnfolio
+beschreibung: Wer lebte wann in welchem Haus, und woher wissen wir das? Programm für Häuserbuch, Haus- und Ortsforschung, jede Angabe mit Beleg. Kostenlos für Mac, Windows und Linux.
+
+<section class="band auftakt blau"><div class="paar"><div>
+<h1>Hausgeschichte: Wer lebte wann in welchem Haus?</h1>
+<p class="gross">Hausgeschichte führt alte Quellen wie Brandkataster, Steuerlisten und Bürgerbücher Haus für Haus zusammen. Jede Angabe bleibt mit ihrer Stelle in der Quelle verbunden.</p>
+<p class="knoepfe"><a class="knopf" href="#laden">Hausgeschichte {{fassung hausgeschichte}} herunterladen</a></p>
+<p class="klein">Kostenlos, für Mac, Windows und Linux. Noch eine Vorschau.</p>
+</div>{{foto haus 1800 1125 eilig | Haus 102 mit seinen Besitzern von Martin Falkner bis Johann Grasmück, den Quellen und den Werten der Gebäude}}</div>
+<p class="klein">Die Bilder zeigen das erfundene Dorf <a href="#beispiel">Haselbronn</a>, das du selbst öffnen kannst.</p></section>
+
+<section class="band"><h2>Was Hausgeschichte kann</h2><dl class="liste">
+<div><dt>Besitzerfolge je Haus</dt><dd>Alle Hausnummern auf einen Blick, je Haus die Besitzer nacheinander, über mehrere Quellen hinweg. Gemeinsame Besitzer und Nachfolger sind als solche zu erkennen.</dd></div>
+<div><dt>Immer mit Beleg</dt><dd>Ein Klick auf einen Namen führt zur Zeile im Originaltext. Jahre stehen nur da, wo sie auch in der Quelle stehen.</dd></div>
+<div><dt>Gebäude und Werte</dt><dd>Wohnhaus, Scheuer, Stallung: Was in den Quellen geschätzt wurde, steht je Haus nebeneinander.</dd></div>
+<div><dt>Tabellen einlesen</dt><dd>Aus ODS, Excel (.xlsx) oder CSV. Du ordnest die Spalten zu und siehst vorher, was unklar ist. Oder du erfasst Fundstellen von Hand.</dd></div>
+<div><dt>Prüfen statt raten</dt><dd>Unklare Zeilen, ähnlich geschriebene Namen, dieselbe Person in mehreren Häusern, Vater und Sohn: Das Programm legt dir vor, was es nicht sicher weiß.</dd></div>
+<div><dt>Neue Hausnummern</dt><dd>Wurde ein Ort neu gezählt, schlägt Hausgeschichte vor, welches alte Haus welchem neuen entspricht.</dd></div>
+</dl></section>
+
+<section class="band ton"><div class="programm um"><div><h2>Der Ortsplan als Karte</h2>
+<p>Lade einen Plan als SVG oder einen Scan als PNG oder JPG. Hausnummern in einem SVG-Plan erkennt das Programm, fehlende Häuser setzt du per Klick.</p>
+<p>Ein Klick auf ein Haus öffnet seine Geschichte. Gelb sind Häuser, bei denen noch etwas zu prüfen ist.</p>
+</div>{{foto karte 1800 1125 | Hausnummernplan des erfundenen Dorfs Haselbronn mit Häuserzeilen, Kirche und Fluss}}</div></section>
+
+<section class="band" id="beispiel"><h2>Zum Ausprobieren: das Dorf Haselbronn</h2>
+<p class="einleitung">Haselbronn gibt es nicht. Personen, Häuser und Werte sind ausgedacht, ihr Aufbau folgt echten Abschriften. Die Dateien liegen <a href="https://github.com/ahnfolio/hausgeschichte/tree/main/beispiel">im Ordner „beispiel“ bei GitHub</a>.</p>
+<ol class="schritte">
+<li><h3>Projekt anlegen</h3><p>„Neues Projekt …“ wählen und einen Ort zum Speichern angeben.</p></li>
+<li><h3>Quellen einlesen</h3><p>Unter „Quellen“ auf „Tabelle importieren“ und die fünf Brandkataster zusammen auswählen.</p></li>
+<li><h3>Plan laden</h3><p>Unter „Karte“ den Hausnummernplan von 1833 importieren.</p></li>
+<li><h3>Umsehen</h3><p>Haus 102 zeigt Besitzerfolge und Werte, Haus 108 gemeinsame Besitzer.</p></li>
+</ol></section>
+
+<section class="band ton" id="laden"><h2>Herunterladen</h2>{{dateien hausgeschichte}}
+<div id="installieren" class="system">
+<div><h3>Mac</h3><ol><li>Die Datei doppelklicken und <strong>Hausgeschichte</strong> auf <strong>Programme</strong> ziehen.</li><li>Hausgeschichte im Ordner „Programme“ doppelklicken. Bei der Warnung auf <strong>Fertig</strong> klicken, nicht auf „In den Papierkorb legen“.</li><li>In <strong>Systemeinstellungen › Datenschutz &amp; Sicherheit</strong> ganz nach unten rollen und zweimal <strong>Dennoch öffnen</strong> wählen.</li></ol></div>
+<div><h3>Windows</h3><ol><li>Die Datei doppelklicken.</li><li>Bei „Der Computer wurde durch Windows geschützt“ auf <strong>Weitere Informationen</strong> und dann auf <strong>Trotzdem ausführen</strong> klicken.</li><li>Den Schritten folgen. Ein Administrator-Passwort ist nicht nötig.</li></ol><p>Fehlt „Trotzdem ausführen“ und nennt Windows 11 die „Intelligente App-Steuerung“, stell bitte nichts um, sondern <a href="https://github.com/ahnfolio/hausgeschichte/issues">melde es</a>.</p></div>
+<div><h3>Linux</h3><ol><li>Mit der rechten Maustaste auf die Datei klicken und unter <strong>Eigenschaften</strong> die Option <strong>Als Programm ausführbar</strong> einschalten.</li><li>Die Datei doppelklicken.</li></ol><p>Passiert nichts, hilft unter Ubuntu, Debian und Mint: <code>sudo apt install fuse3 libxkbcommon-x11-0</code></p></div>
+</div>
+<p class="klein">Die Warnung kommt, weil Hausgeschichte nicht bei Apple und Microsoft angemeldet ist. Neue Fassungen meldet das Programm selbst und baut sie auf Klick ein.</p></section>
+
+<section class="band"><h2>Gut zu wissen</h2><dl class="liste">
+<div><dt>Deine Daten</dt><dd>Ein Projekt ist eine einzige Datei auf deinem Rechner. Du brauchst kein Konto.</dd></div>
+<div><dt>Eigene Webseite</dt><dd>Der Export als JSON liefert die Daten für eine eigene Webseite. <a href="https://github.com/ahnfolio/hausgeschichte/blob/main/docs/export-format.md">Beschreibung des Formats</a></dd></div>
+<div><dt>KI, nur wenn du möchtest</dt><dd>Ein verbundenes KI-Programm kann im Projekt nachlesen und Fragen mit Beleg beantworten, aber nichts ändern. Was es liest, geht an seinen Anbieter. <a href="https://github.com/ahnfolio/hausgeschichte#ki-anbinden-optional">Anleitung zum Verbinden</a></dd></div>
+<div><dt>Was noch fehlt</dt><dd>PDF als Karte, Nachzeichnen von Plänen im Programm, ein Zeitregler für die Karte und das direkte Einlesen aus <a href="seite:lesepult">Lesepult</a>.</dd></div>
+</dl></section>

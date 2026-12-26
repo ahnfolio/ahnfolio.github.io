@@ -1,0 +1,53 @@
+name: Webseite veröffentlichen
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  bauen:
+    runs-on: ubuntu-latest
+    outputs:
+      bereit: ${{ steps.pruefen.outputs.bereit }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Impressum und Sichtbarkeit prüfen
+        id: pruefen
+        env:
+          PRIVAT: ${{ github.event.repository.private }}
+        run: |
+          if grep -q "HIER EINTRAGEN" impressum.txt; then
+            echo "::notice::impressum.txt ist noch nicht ausgefüllt, es wird nichts veröffentlicht."
+          elif [ "$PRIVAT" = "true" ]; then
+            echo "::notice::Das Repository ist noch privat, es wird nichts veröffentlicht."
+          else
+            echo "bereit=ja" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Seite bauen
+        run: python3 bauen.py --vorschau
+      - if: steps.pruefen.outputs.bereit == 'ja'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ausgabe
+          include-hidden-files: true
+
+  veroeffentlichen:
+    needs: bauen
+    if: needs.bauen.outputs.bereit == 'ja'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v5
