@@ -1,4 +1,4 @@
-Name: HIER EINTRAGEN
-Straße: HIER EINTRAGEN
-Ort: HIER EINTRAGEN
-E-Mail: HIER EINTRAGEN
+Name: Jakob Oberndörfer
+Straße: Gartenstraße 21
+Ort: 86947 Weil
+E-Mail: jakob@oberndoerfer.net
