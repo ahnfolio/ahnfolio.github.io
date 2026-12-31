@@ -16,25 +16,29 @@ beschreibung: Wer lebte wann in welchem Haus, und woher wissen wir das? Programm
 <div><dt>Tabellen einlesen</dt><dd>Aus ODS, Excel (.xlsx) oder CSV. Du ordnest die Spalten zu und siehst vorher, was unklar ist. Oder du erfasst Fundstellen von Hand.</dd></div>
 <div><dt>Einträge aus Lesepult übernehmen</dt><dd>Was du in <a href="seite:lesepult">Lesepult</a> abgeschrieben und eingetragen hast, liest Hausgeschichte direkt ein, beim ersten Mal mit Vorschau. Das gilt auch für Eintragsarten, die du in Lesepult selbst angelegt hast. Umgekehrt kannst du vorhandene Quellen ganz ins Lesepult umziehen und dort weiterbearbeiten. Du brauchst dafür Lesepult 0.7.0 oder neuer. Übergabe und Umzug sind neu: Lege vorher eine Kopie deiner Projektdatei an.</dd></div>
 <div><dt>Personen vergleichen</dt><dd>Wer dieselbe Person sein könnte, steht nebeneinander, Zeile für Zeile mit „passt“ oder „passt nicht“. Du hakst an, wer zusammengehört, und führst sie mit einem Klick zusammen.</dd></div>
-<div><dt>Prüfen statt raten</dt><dd>Unklare Zeilen, ähnlich geschriebene Namen, dieselbe Person in mehreren Häusern, Vater und Sohn: Das Programm legt dir vor, was es nicht sicher weiß.</dd></div>
+<div><dt>Prüfen statt raten</dt><dd>Unklare Zeilen, ähnlich geschriebene Namen, dieselbe Person in mehreren Häusern, Vater und Sohn: Das Programm legt dir vor, was es nicht sicher weiß. Unsichere Einträge zählen erst mit, wenn du sie geprüft hast.</dd></div>
 <div><dt>Neue Hausnummern</dt><dd>Wurde ein Ort neu gezählt, schlägt Hausgeschichte vor, welches alte Haus welchem neuen entspricht.</dd></div>
 </dl></section>
 
 <section class="band ton"><div class="programm um"><div><h2>Der Ortsplan als Karte</h2>
 <p>Lade einen Plan als SVG oder einen Scan als PNG oder JPG. Hausnummern in einem SVG-Plan erkennt das Programm, fehlende Häuser setzt du per Klick.</p>
-<p>Ein Klick auf ein Haus öffnet seine Geschichte. Gelb sind Häuser, bei denen noch etwas zu prüfen ist.</p>
-</div>{{foto karte 1800 1125 | Hausnummernplan des erfundenen Dorfs Haselbronn mit Häuserzeilen, Kirche und Fluss}}</div></section>
+<p>Klickst du ein Haus an, steht seine Geschichte rechts daneben. Gelb sind Häuser, bei denen noch etwas zu prüfen ist.</p>
+</div>{{foto karte 1800 1125 | Links die Karte mit Häusern, Grundstücken und der Kirchgasse, rechts Haus 57 mit seiner Besitzerfolge}}</div></section>
 
-<section class="band" id="beispiel"><h2>Zum Ausprobieren: das Dorf Haselbronn</h2>
-<p class="einleitung">Haselbronn gibt es nicht. Personen, Häuser und Werte sind ausgedacht, ihr Aufbau folgt echten Abschriften. Die Dateien liegen <a href="https://github.com/ahnfolio/hausgeschichte/tree/main/beispiel">im Ordner „beispiel“ bei GitHub</a>.</p>
+<section class="band"><div class="programm"><div><h2>Die Karte selbst zeichnen</h2>
+<p>Zeichne Grundstücke, Straßen und Häuser direkt im Programm und ändere, was schon da ist. Grundstücke haben beliebig viele Ecken, Straßen dürfen an jeder Stelle anders breit sein.</p>
+<p>Trägst du ein, seit wann und bis wann es etwas gab, zeigt „Stand im Jahr“ die Karte zu dieser Zeit.</p>
+</div>{{foto karte-bearbeiten 1800 1125 | Karte bearbeiten: das Grundstück zu Haus 57 mit seinen Eckpunkten, rechts das Werkzeug mit Flurnummer und Jahren}}</div></section>
+
+<section class="band ton" id="beispiel"><h2>Zum Ausprobieren: das Dorf Haselbronn</h2>
+<p class="einleitung">Haselbronn gibt es nicht. Personen, Häuser und Werte sind ausgedacht, ihr Aufbau folgt echten Abschriften. Die einzelnen Dateien, auch zum Üben des Einlesens, liegen <a href="https://github.com/ahnfolio/hausgeschichte/tree/main/beispiel">im Ordner „beispiel“ bei GitHub</a>.</p>
 <ol class="schritte">
-<li><h3>Projekt anlegen</h3><p>„Neues Projekt …“ wählen und einen Ort zum Speichern angeben.</p></li>
-<li><h3>Quellen einlesen</h3><p>Unter „Quellen“ auf „Tabelle importieren“ und die fünf Brandkataster zusammen auswählen.</p></li>
-<li><h3>Plan laden</h3><p>Unter „Karte“ den Hausnummernplan von 1833 importieren.</p></li>
-<li><h3>Umsehen</h3><p>Haus 102 zeigt Besitzerfolge und Werte, Haus 108 gemeinsame Besitzer.</p></li>
+<li><h3>Beispiel öffnen</h3><p>Auf der Startseite „Beispiel öffnen“ wählen. Du arbeitest in einer eigenen Kopie und kannst nichts kaputt machen.</p></li>
+<li><h3>Häuser ansehen</h3><p>Haus 102 zeigt Besitzerfolge und Werte, Haus 108 gemeinsame Besitzer.</p></li>
+<li><h3>Karte ausprobieren</h3><p>Unter „Karte“ ein Haus anklicken oder mit „Karte bearbeiten“ ein Grundstück zeichnen.</p></li>
 </ol></section>
 
-<section class="band ton" id="laden"><h2>Herunterladen</h2>{{dateien hausgeschichte}}
+<section class="band" id="laden"><h2>Herunterladen</h2>{{dateien hausgeschichte}}
 <div id="installieren" class="system">
 <div><h3>Mac</h3><ol><li>Die Datei doppelklicken und <strong>Hausgeschichte</strong> auf <strong>Programme</strong> ziehen.</li><li>Hausgeschichte im Ordner „Programme“ doppelklicken. Bei der Warnung auf <strong>Fertig</strong> klicken, nicht auf „In den Papierkorb legen“.</li><li>In <strong>Systemeinstellungen › Datenschutz &amp; Sicherheit</strong> ganz nach unten rollen und zweimal <strong>Dennoch öffnen</strong> wählen.</li></ol></div>
 <div><h3>Windows</h3><ol><li>Die Datei doppelklicken.</li><li>Bei „Der Computer wurde durch Windows geschützt“ auf <strong>Weitere Informationen</strong> und dann auf <strong>Trotzdem ausführen</strong> klicken.</li><li>Den Schritten folgen. Ein Administrator-Passwort ist nicht nötig.</li></ol><p>Fehlt „Trotzdem ausführen“ und nennt Windows 11 die „Intelligente App-Steuerung“, stell bitte nichts um, sondern <a href="https://github.com/ahnfolio/hausgeschichte/issues">melde es</a>.</p></div>
@@ -42,9 +46,9 @@ beschreibung: Wer lebte wann in welchem Haus, und woher wissen wir das? Programm
 </div>
 <p class="klein">Die Warnung kommt, weil Hausgeschichte nicht bei Apple und Microsoft angemeldet ist. Neue Fassungen meldet das Programm selbst und baut sie auf Klick ein.</p></section>
 
-<section class="band"><h2>Gut zu wissen</h2><dl class="liste">
-<div><dt>Deine Daten</dt><dd>Ein Projekt ist eine einzige Datei auf deinem Rechner. Du brauchst kein Konto.</dd></div>
+<section class="band ton"><h2>Gut zu wissen</h2><dl class="liste">
+<div><dt>Deine Daten</dt><dd>Ein Projekt ist eine einzige Datei auf deinem Rechner. Du brauchst kein Konto. Projekte aus älteren Fassungen stellt 0.9 beim ersten Öffnen um und legt eine Kopie der alten Datei daneben. Ältere Fassungen können die umgestellte Datei nicht mehr öffnen.</dd></div>
 <div><dt>Eigene Webseite</dt><dd>Der Export als JSON liefert die Daten für eine eigene Webseite. <a href="https://github.com/ahnfolio/hausgeschichte/blob/main/docs/export-format.md">Beschreibung des Formats</a></dd></div>
-<div><dt>KI, nur wenn du möchtest</dt><dd>Ein verbundenes KI-Programm kann im Projekt nachlesen, Fragen mit Beleg beantworten und Personen vergleichen. Eintragen und Vorschläge machen kann es nur, wenn du es für das Projekt erlaubst, und du entscheidest danach. Was es liest, geht an seinen Anbieter. <a href="https://github.com/ahnfolio/hausgeschichte#ki-anbinden-optional">Anleitung zum Verbinden</a></dd></div>
-<div><dt>Was noch fehlt</dt><dd>PDF als Karte, Nachzeichnen von Plänen im Programm und ein Zeitregler für die Karte.</dd></div>
+<div><dt>KI, nur wenn du möchtest</dt><dd>Ein verbundenes KI-Programm kann im Projekt nachlesen, Fragen mit Beleg beantworten und Personen vergleichen. Eintragen kann es nur, wenn du es für das Projekt erlaubst. Dann gilt sofort, was es sicher weiß; Unsicheres zählt erst, wenn du es geprüft hast. Alles steht unter „Prüfen“ bei „Von KI“, dort bestätigst, bearbeitest oder nimmst du es zurück. Was du selbst eingetragen hast, ändert es nicht. Was es liest, geht an seinen Anbieter. <a href="https://github.com/ahnfolio/hausgeschichte#ki-anbinden-optional">Anleitung zum Verbinden</a></dd></div>
+<div><dt>Was noch fehlt</dt><dd>PDF als Karte.</dd></div>
 </dl></section>
